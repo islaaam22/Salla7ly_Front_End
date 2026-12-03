@@ -10,14 +10,12 @@
       {{ message.content }}
     </p>
 
-    <!-- Image -->
     <img
       *ngIf="message.messageType === 1"
       [src]="message.attachmentUrls"
       class="msg-image"
     />
 
-    <!-- Voice -->
     <audio
       *ngIf="message.messageType === 2"
       [src]="message.attachmentUrls"
@@ -25,7 +23,6 @@
       class="msg-audio"
     ></audio>
 
-    <!-- Time + Read -->
     <div class="msg-meta">
       <small class="msg-time">{{ message.sentAt | date: 'shortTime' }}</small>
       <i

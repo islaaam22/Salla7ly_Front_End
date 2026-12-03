@@ -27,7 +27,7 @@ export class ChatSignalRService {
     return this.connection?.state === signalR.HubConnectionState.Connected;
   }
 
-  // ── Connection lifecycle ──────────────────────────────────────────────────
+  // ── Connection lifecycle
 
   connect(token: string): Promise<void> {
     this.connection = new signalR.HubConnectionBuilder()
@@ -71,7 +71,7 @@ export class ChatSignalRService {
   });
 }
 
-  // ── Invoke methods ────────────────────────────────────────────────────────
+  // ── Invoke methods 
 
   joinRequest(requestId: number): Promise<void> {
     return this.connection.invoke('JoinRequest', requestId);
