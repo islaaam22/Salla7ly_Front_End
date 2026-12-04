@@ -7,7 +7,8 @@ import { NotificationService } from '../../services/notification-service';
   selector: 'app-notifications',
   standalone: true,
   imports: [CommonModule],
-  templateUrl: './notifications.html'
+  templateUrl: './notifications.html',
+  styleUrl: './notifications.css',
 })
 export class Notifications implements OnInit {
   private notificationService = inject(NotificationService);

@@ -105,7 +105,13 @@ export class ChatComponent implements OnInit, OnDestroy {
   getSelectedConversation(): Conversation | undefined {
     return this.conversations.find((c) => c.requestId === this.selectedRequestId);
   }
-
+  async backToList() {
+  if (this.selectedRequestId) {
+    await this.chatHub.leaveRequest(this.selectedRequestId);
+  }
+  this.selectedRequestId = null;
+  this.messages = [];
+}
   loadMoreMessages() {
     if (!this.selectedRequestId) return;
 

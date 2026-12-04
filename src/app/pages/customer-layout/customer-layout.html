@@ -1,7 +1,17 @@
 <div class="d-flex min-vh-100" dir="rtl">
-  <app-customer-sidebar></app-customer-sidebar>
-  <main class="flex-grow-1 overflow-auto">
+
+  <button class="menu-btn" (click)="sidebarOpen = !sidebarOpen">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+  <div class="drawer-backdrop" [class.show]="sidebarOpen" (click)="sidebarOpen = false"></div>
+
+  <div class="sidebar-drawer" [class.open]="sidebarOpen" (click)="sidebarOpen = false">
+    <app-customer-sidebar></app-customer-sidebar>
+  </div>
+
+  <main class="flex-grow-1 overflow-auto dash-main">
     <router-outlet></router-outlet>
   </main>
+
   <app-ai-support></app-ai-support>
 </div>

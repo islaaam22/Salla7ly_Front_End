@@ -58,7 +58,6 @@ saveToken(token: string, role: string, refreshToken?: string, userName?: string)
   if (refreshToken) localStorage.setItem('refreshToken', refreshToken);
   if (userName) localStorage.setItem('userName', userName);
 
-  // استخرج الـ userId من الـ token
   try {
     const payload = JSON.parse(atob(token.split('.')[1]));
     const userId = payload['http://schemas.xmlsoap.org/ws/2005/05/identity/claims/nameidentifier'];
@@ -82,7 +81,6 @@ logout() {
     localStorage.removeItem('refreshToken');
     localStorage.removeItem('role');
     localStorage.removeItem('user');
-    // verification_status is intentionally kept across sessions
   }
 
 

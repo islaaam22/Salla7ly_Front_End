@@ -8,4 +8,4 @@ import { AiSupport } from '../ai-support/ai-support';
   imports: [RouterOutlet, CustomerSidebar, AiSupport],
   templateUrl: './customer-layout.html'
 })
-export class CustomerLayout {}
+export class CustomerLayout {sidebarOpen = false;}

@@ -13,7 +13,6 @@ import { Auth } from '../../services/auth';
 export class CustomerSidebar implements OnInit {
   userName = '';
   userInitial = '?';
-
   navItems = [
   { label: 'لوحة التحكم', icon: 'fa-solid fa-table-cells-large', link: '/customer/dashboard' },
   { label: 'الملف الشخصي', icon: 'fa-regular fa-user', link: '/customer/profile' },

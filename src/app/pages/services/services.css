@@ -324,3 +324,19 @@
 .btn-cta-ghost:hover {
   background: rgba(255, 255, 255, 0.1);
 }
+@media (max-width: 991.98px) {
+  .svc-grid { grid-template-columns: repeat(2, 1fr); }
+  .page-hero { padding: 48px 24px 56px; }
+  .services-section, .cta-section { padding: 56px 20px; }
+  .cta-box { padding: 48px 28px; }
+}
+
+@media (max-width: 575.98px) {
+  .svc-grid { grid-template-columns: 1fr; }
+  .page-hero h1 { font-size: 2rem; }
+  .hero-stats { flex-wrap: wrap; gap: 24px 32px; margin-top: 32px; padding-top: 28px; }
+  .hero-stats > div { flex: 0 0 40%; }
+  .cta-h { font-size: 1.6rem; }
+  .cta-btns { flex-direction: column; }
+  .btn-cta-main, .btn-cta-ghost { width: 100%; justify-content: center; }
+}

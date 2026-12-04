@@ -1,9 +1,12 @@
 <div class="d-flex admin-layout" dir="rtl">
+  <button class="menu-btn" (click)="sidebarOpen = !sidebarOpen">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+  <div class="drawer-backdrop" [class.show]="sidebarOpen" (click)="sidebarOpen = false"></div>
 
-  <app-admin-sidebar></app-admin-sidebar>
+  <div class="sidebar-drawer" [class.open]="sidebarOpen" (click)="sidebarOpen = false">
+    <app-admin-sidebar></app-admin-sidebar>
+  </div>
 
-  <main class="flex-grow-1 admin-main">
-    <router-outlet></router-outlet>
-  </main>
-
+  <main class="flex-grow-1 admin-main dash-main dash-pad"><router-outlet></router-outlet></main>
 </div>

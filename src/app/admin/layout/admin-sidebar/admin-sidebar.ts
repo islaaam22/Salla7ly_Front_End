@@ -12,7 +12,7 @@ import { RouterLink, RouterLinkActive, Router } from '@angular/router';
 export class AdminSidebar {
   userName = localStorage.getItem('userName') ?? 'مشرف';
   userInitial = this.userName.charAt(0).toUpperCase();
-
+  
   navItems = [
     { label: 'لوحة المشرف', icon: 'fa-solid fa-table-cells-large', link: '/admin/dashboard' },
     //{ label: 'الإحصائيات', icon: 'fa-solid fa-chart-line', link: '/admin/statistics' },
