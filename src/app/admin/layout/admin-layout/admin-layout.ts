@@ -8,4 +8,4 @@ import { AdminSidebar } from '../admin-sidebar/admin-sidebar';
   templateUrl: './admin-layout.html',
   styleUrl: './admin-layout.css'
 })
-export class AdminLayout {}
+export class AdminLayout {sidebarOpen = false;}

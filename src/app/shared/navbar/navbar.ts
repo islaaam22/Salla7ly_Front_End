@@ -9,6 +9,7 @@ import { Router } from '@angular/router';
   styleUrl: './navbar.css',
 })
 export class Navbar {
+  menuOpen = false;
   constructor(private router: Router) {}
 
   goToLogin() {

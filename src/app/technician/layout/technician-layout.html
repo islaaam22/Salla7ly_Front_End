@@ -1,4 +1,11 @@
 <div class="d-flex">
+  <button class="menu-btn" (click)="sidebarOpen = !sidebarOpen">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+  <div class="drawer-backdrop" [class.show]="sidebarOpen" (click)="sidebarOpen = false"></div>
+
+  <div class="sidebar-drawer" [class.open]="sidebarOpen" (click)="sidebarOpen = false">
+
   <!-- Sidebar -->
   <aside class="sidebar-wrap">
     <!-- Logo -->
@@ -37,7 +44,7 @@
       </button>
     </div>
   </aside>
-
+  </div>
 
 
   <!-- Main Content -->

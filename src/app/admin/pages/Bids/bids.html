@@ -57,6 +57,7 @@
 
     <!-- Table -->
     <div class="bg-white rounded-4 p-4" style="border:1px solid #e8edf2;">
+      <div class="table-responsive">
       <table class="w-100" style="border-collapse:collapse;">
         <thead>
           <tr style="border-bottom:2px solid #e8edf2;">
@@ -104,11 +105,11 @@
                     ⭐ {{ bid.technicianRating }} · {{ bid.technicianJobs }} مهمة
                   </div>
                 </div>
-                
+
                 <img *ngIf="bid.technicianAvatar && bid.technicianAvatar !== 'string'"
                      [src]="bid.technicianAvatar"
                      style="width:32px;height:32px;border-radius:50%;object-fit:cover;">
-                     
+
               </div>
             </td>
 
@@ -161,6 +162,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
     </div>
 
   </div>

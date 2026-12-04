@@ -12,7 +12,7 @@ import { Auth } from '../../services/auth';
 export class TechnicianLayout implements OnInit {
   technicianName = '';
   avatarLetter = '';
-
+  sidebarOpen = false;
   navItems = [
     { label: 'لوحة التحكم', icon: 'fa-solid fa-table-cells-large', route: '/technician/dashboard' },
     { label: 'طلبات متاحة', icon: 'fa-regular fa-clipboard', route: '/technician/available-requests' },

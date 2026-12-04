@@ -1,6 +1,9 @@
-<div class="container-fluid vh-100 p-0 overflow-hidden" dir="rtl">
+<div
+  class="container-fluid chat-root p-0 overflow-hidden"
+  [class.chat-open]="selectedRequestId"
+  dir="rtl"
+>
   <div class="d-flex h-100">
-
     <!-- ── Conversation list (right) ── -->
     <div class="convlist-panel d-flex flex-column">
       <div class="p-3 border-bottom">
@@ -57,11 +60,13 @@
     </div>
 
     <!-- ── Chat panel (left) ── -->
-    <div class="flex-grow-1 h-100 d-flex flex-column chat-panel">
+    <div class="flex-grow-1 h-100 d-flex flex-column chat-panel chat-main">
       <ng-container *ngIf="selectedRequestId; else noChat">
-
         <!-- Header -->
         <div class="d-flex align-items-center gap-3 px-4 py-3 chat-header">
+          <button class="chat-back-btn" (click)="backToList()">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
           <div class="conv-avatar conv-avatar-sm flex-shrink-0">
             {{ getSelectedConversation()?.otherPartyName?.[0] ?? '?' }}
           </div>
@@ -84,7 +89,10 @@
         </div>
 
         <!-- Messages -->
-        <div class="flex-grow-1 overflow-auto px-4 py-3 d-flex flex-column gap-1" #messagesContainer>
+        <div
+          class="flex-grow-1 overflow-auto px-4 py-3 d-flex flex-column gap-1"
+          #messagesContainer
+        >
           <div *ngIf="isLoading" class="text-center py-4 loading-text">
             <div class="spinner-border spinner-border-sm me-2"></div>
             جاري التحميل...

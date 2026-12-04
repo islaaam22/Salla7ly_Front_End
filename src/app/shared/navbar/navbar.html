@@ -2,21 +2,15 @@
   <div class="container-fluid">
     <a class="navbar-brand fw-bold fs-3 text-dark d-flex align-items-center gap-4" routerLink="/">
       <div class="logo">
-        <img src="images/Logo-removebg-preview.png" alt="" style="width: 200px;  height: 140px;"/>
+        <img src="images/Logo-removebg-preview.png" alt="" style="width: auto; height: 70px;" />
       </div>
-
     </a>
 
-    <button
-      class="navbar-toggler"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#navMenu"
-    >
+    <button class="navbar-toggler" type="button" (click)="menuOpen = !menuOpen">
       <span class="navbar-toggler-icon"></span>
     </button>
 
-    <div class="collapse navbar-collapse" id="navMenu">
+    <div class="collapse navbar-collapse" [class.show]="menuOpen" id="navMenu" (click)="menuOpen = false">
       <ul class="navbar-nav mx-auto gap-3">
         <li class="nav-item">
           <a

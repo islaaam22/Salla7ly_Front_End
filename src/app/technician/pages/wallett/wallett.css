@@ -399,7 +399,7 @@
 }
 
 /* ── RESPONSIVE ── */
- 
+
 .withdrawal-empty i,
 .withdrawal-empty .fa-spin {
   display: block;
@@ -516,4 +516,27 @@
   opacity: .7;
   cursor: not-allowed;
   transform: none !important;
+}
+/* ── RESPONSIVE ── */
+@media (max-width: 991.98px) {
+  .earnings-page { min-height: 0; padding: 0 0 24px; }
+  .earnings-top-grid,
+  .earnings-bottom-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 575.98px) {
+  .earnings-title { font-size: 22px; }
+  .balance-card { padding: 24px 20px; border-radius: 20px; }
+  .balance-value { font-size: 2rem; }
+  .small-card { padding: 18px; }
+  .small-card-val { font-size: 20px; }
+  .earnings-card { padding: 18px; }
+  .withdrawal-item { gap: 12px; }
+
+  .bars-chart { gap: 8px; height: 180px; }
+  .bar-col { min-width: 0; }
+  .bar-track { width: 26px; }
+  .bar-amount { font-size: 10px; text-align: center; }
+
+  .modal-box { padding: 24px 18px; max-height: 90dvh; overflow-y: auto; }
 }

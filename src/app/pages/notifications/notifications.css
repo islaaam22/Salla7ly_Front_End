@@ -1,0 +1,8 @@
+.notif-bleed { display: block; }
+
+/* In the technician layout, cancel its extra padding so the page matches the customer one */
+:host-context(.main-content) .notif-bleed { margin: -36px -40px -36px; }
+
+@media (max-width: 991.98px) {
+  :host-context(.main-content) .notif-bleed { margin: 0 -16px -36px; }
+}
